@@ -1,0 +1,21 @@
+<header>
+ <h1>💬 Fin <span style="font-weight:400;color:var(--mut);font-size:12px">mensal</span></h1>
+ <div class="mn"><button id="pm">‹</button><b id="ml"></b><button id="nm">›</button></div>
+ <button class="hb" id="bTheme">🌓</button><button class="hb" id="bBk">Backup</button><button class="hb" id="bRs">Zerar tudo</button><button class="hb" id="bDemo">Carregar exemplo</button>
+</header>
+<main>
+ <section class="pane" id="p-chat">
+  <div class="msgs" id="msgs"></div>
+  <div class="chips" id="chips"></div>
+  <div class="comp"><input id="inp" placeholder="Ex.: Gastei 45,90 no almoço no débito" autocomplete="off"><button id="sendBtn" type="button">Enviar</button></div>
+ </section>
+ <section class="pane" id="p-dash">
+  <div class="tabs"><button data-tb="geral">Visão Geral</button><button data-tb="fixos">Gastos Fixos</button><button data-tb="vars">Gastos Variáveis</button><button data-tb="tut">❓ Tutorial</button><button data-tb="metas">Reservas/Metas</button></div>
+  <div class="scroll" id="dash"></div>
+ </section>
+</main>
+<nav><button data-t="chat">💬 Chat</button><button data-t="dash">📊 Painel</button></nav>
+<div id="modal"><div class="card"><h3 id="mT"></h3><textarea id="mTa"></textarea><div class="f"><button id="mCopy" type="button">Copiar</button><button id="mImp" type="button">Importar</button><button id="mClose" type="button" style="background:var(--bd);color:var(--tx)">Fechar</button></div><div class="meta" id="mMsg"></div></div></div>
+
+<div id="cf"><div class="card"><h3 id="cT"></h3><div class="meta" id="cM"></div><div class="f"><button id="cY" type="button">Sim, debitar</button><button id="cN" type="button" style="background:var(--bd);color:var(--tx)">Não debitar</button></div></div></div>
+<div id="ed"><div class="card"><h3 id="eT"></h3><div id="eF"></div><div class="f"><button id="eOk" type="button">Salvar</button><button id="eNo" type="button" style="background:var(--bd);color:var(--tx)">Cancelar</button></div></div></div>
